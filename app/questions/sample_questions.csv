@@ -1,0 +1,31 @@
+category,subcategory,difficulty,text_en,text_bn,option_a_en,option_b_en,option_c_en,option_d_en,option_a_bn,option_b_bn,option_c_bn,option_d_bn,correct
+Sample: Maths,Arithmetic,easy,What is 7 + 8?,৭ + ৮ = কত?,13,14,15,16,১৩,১৪,১৫,১৬,C
+Sample: Maths,Arithmetic,easy,What is 9 multiplied by 6?,৯ কে ৬ দিয়ে গুণ করলে কত হয়?,45,54,56,63,৪৫,৫৪,৫৬,৬৩,B
+Sample: Maths,Arithmetic,easy,What is 100 divided by 4?,১০০ কে ৪ দিয়ে ভাগ করলে কত হয়?,25,20,40,50,২৫,২০,৪০,৫০,A
+Sample: Maths,Arithmetic,easy,What is 15 minus 7?,১৫ থেকে ৭ বিয়োগ করলে কত হয়?,6,9,7,8,৬,৯,৭,৮,D
+Sample: Everyday,Time,easy,How many days are there in a week?,এক সপ্তাহে কয় দিন?,6,7,8,5,৬,৭,৮,৫,B
+Sample: Everyday,Time,easy,How many months are there in a year?,এক বছরে কয় মাস?,10,11,12,13,১০,১১,১২,১৩,C
+Sample: Everyday,Time,easy,How many minutes are there in one hour?,এক ঘণ্টায় কত মিনিট?,60,30,90,100,৬০,৩০,৯০,১০০,A
+Sample: Maths,Numbers and shapes,easy,How many sides does a triangle have?,ত্রিভুজের বাহু কয়টি?,2,3,4,5,২,৩,৪,৫,B
+Sample: Maths,Numbers and shapes,hard,How many sides does a hexagon have?,ষড়ভুজের বাহু কয়টি?,5,8,6,7,৫,৮,৬,৭,C
+Sample: Geography,Capitals,easy,What is the capital of Bangladesh?,বাংলাদেশের রাজধানী কোনটি?,Dhaka,Chattogram,Khulna,Rajshahi,ঢাকা,চট্টগ্রাম,খুলনা,রাজশাহী,A
+Sample: Geography,Capitals,easy,What is the capital of Japan?,জাপানের রাজধানী কোনটি?,Seoul,Beijing,Tokyo,Bangkok,সিউল,বেইজিং,টোকিও,ব্যাংকক,C
+Sample: Geography,Capitals,easy,What is the capital of France?,ফ্রান্সের রাজধানী কোনটি?,London,Paris,Rome,Madrid,লন্ডন,প্যারিস,রোম,মাদ্রিদ,B
+Sample: Bangladesh,Symbols,easy,What is the national flower of Bangladesh?,বাংলাদেশের জাতীয় ফুল কোনটি?,Water lily,Rose,Marigold,Sunflower,শাপলা,গোলাপ,গাঁদা,সূর্যমুখী,A
+Sample: Bangladesh,Symbols,easy,What is the national animal of Bangladesh?,বাংলাদেশের জাতীয় পশু কোনটি?,Elephant,Deer,Lion,Royal Bengal Tiger,হাতি,হরিণ,সিংহ,রয়েল বেঙ্গল টাইগার,D
+Sample: Bangladesh,History,easy,In which year did Bangladesh win its Liberation War?,বাংলাদেশ কোন সালে মুক্তিযুদ্ধে বিজয় অর্জন করে?,1947,1971,1952,1990,১৯৪৭,১৯৭১,১৯৫২,১৯৯০,B
+Sample: Science,Space,easy,Which planet is known as the Red Planet?,কোন গ্রহকে লাল গ্রহ বলা হয়?,Venus,Jupiter,Mars,Saturn,শুক্র,বৃহস্পতি,মঙ্গল,শনি,C
+Sample: Science,Space,medium,Which is the largest planet in our solar system?,সৌরজগতের সবচেয়ে বড় গ্রহ কোনটি?,Jupiter,Earth,Saturn,Neptune,বৃহস্পতি,পৃথিবী,শনি,নেপচুন,A
+Sample: Science,Nature,medium,Which gas do plants take from the air to make food?,খাদ্য তৈরির জন্য উদ্ভিদ বাতাস থেকে কোন গ্যাস গ্রহণ করে?,Oxygen,Carbon dioxide,Nitrogen,Hydrogen,অক্সিজেন,কার্বন ডাই-অক্সাইড,নাইট্রোজেন,হাইড্রোজেন,B
+Sample: Science,Nature,easy,What is the chemical formula of water?,পানির রাসায়নিক সংকেত কোনটি?,H2O,CO2,O2,NaCl,H2O,CO2,O2,NaCl,A
+Sample: Science,Nature,medium,At how many degrees Celsius does pure water boil at sea level?,সমুদ্রপৃষ্ঠে বিশুদ্ধ পানি কত ডিগ্রি সেলসিয়াসে ফোটে?,50,90,100,120,৫০,৯০,১০০,১২০,C
+Sample: Science,Nature,hard,Which organ pumps blood through the human body?,মানবদেহে কোন অঙ্গ রক্ত সঞ্চালন করে?,Liver,Lung,Kidney,Heart,যকৃৎ,ফুসফুস,বৃক্ক,হৃৎপিণ্ড,D
+Sample: Geography,Earth,medium,Which is the largest ocean on Earth?,পৃথিবীর সবচেয়ে বড় মহাসাগর কোনটি?,Atlantic,Pacific,Indian,Arctic,আটলান্টিক,প্রশান্ত,ভারত,উত্তর,B
+Sample: Geography,Earth,easy,In the seven-continent model how many continents are there?,সাত মহাদেশের হিসাবে মোট মহাদেশ কয়টি?,5,6,7,8,৫,৬,৭,৮,C
+Sample: Geography,Earth,easy,In which direction does the sun rise?,সূর্য কোন দিকে ওঠে?,East,West,North,South,পূর্ব,পশ্চিম,উত্তর,দক্ষিণ,A
+Sample: Everyday,Sport and language,easy,How many players from one cricket team field at the same time?,ক্রিকেটে এক দলের কতজন খেলোয়াড় একসঙ্গে ফিল্ডিং করেন?,9,10,12,11,৯,১০,১২,১১,D
+Sample: Everyday,Sport and language,easy,Which colour do you get by mixing blue and yellow paint?,নীল ও হলুদ রং মেশালে কোন রং হয়?,Orange,Green,Purple,Brown,কমলা,সবুজ,বেগুনি,বাদামি,B
+Sample: Everyday,Sport and language,easy,How many letters are there in the English alphabet?,ইংরেজি বর্ণমালায় কয়টি অক্ষর আছে?,24,25,26,28,২৪,২৫,২৬,২৮,C
+Sample: Maths,Arithmetic,medium,What is the square of 12?,১২ এর বর্গ কত?,124,144,132,154,১২৪,১৪৪,১৩২,১৫৪,B
+Sample: Science,Nature,medium,Which is the largest animal on Earth?,পৃথিবীর সবচেয়ে বড় প্রাণী কোনটি?,Blue whale,African elephant,Giraffe,Whale shark,নীল তিমি,আফ্রিকান হাতি,জিরাফ,তিমি হাঙর,A
+Sample: Maths,Numbers and shapes,hard,What is the smallest prime number?,সবচেয়ে ছোট মৌলিক সংখ্যা কোনটি?,0,1,2,3,০,১,২,৩,C
